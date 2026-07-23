@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Demorado/3:30 — DPOS</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+  <!-- Pantalla de bienvenida: el navegador no deja autoplay con sonido, así que pedimos un click -->
+  <div id="pantalla-inicio" class="pantalla-inicio">
+    <div class="grano"></div>
+    <p class="eyebrow">DPOS</p>
+    <h1 class="titulo-inicio">Demorado/3:30</h1>
+    <button id="btn-play" class="btn-play" aria-label="Reproducir canción">
+      <span class="triangulo"></span>
+    </button>
+    <p class="ayuda">tocá para escuchar</p>
+  </div>
+
+  <main class="escenario" id="escenario">
+    <div class="grano"></div>
+
+    <!-- Columna izquierda: letra sincronizada -->
+    <section class="columna-letra">
+      <header class="encabezado-cancion">
+        <p class="eyebrow">DPOS</p>
+        <h1>Demorado/3:30</h1>
+      </header>
+      <div id="contenedor-letra" class="contenedor-letra">
+        <!-- Las líneas se insertan por JS desde lyrics.json -->
+      </div>
+    </section>
+
+    <!-- Columna derecha: foto en formato disco de vinilo -->
+    <aside class="columna-foto">
+      <div class="brazo-disco"></div>
+      <div id="disco" class="disco">
+        <img src="{{ url_for('static', filename='img/' + archivo_foto) }}" alt="Foto" class="foto-disco">
+        <div class="hoyo-disco"></div>
+      </div>
+      <div class="controles">
+        <button id="btn-toggle" class="btn-toggle" aria-label="Pausar o reproducir">⏸</button>
+        <div class="barra-tiempo">
+          <span id="tiempo-actual">0:00</span>
+          <input type="range" id="barra-progreso" value="0" min="0" max="100" step="0.1">
+          <span id="tiempo-total">0:00</span>
+        </div>
+      </div>
+    </aside>
+  </main>
+
+  <audio id="audio" src="{{ url_for('static', filename='audio/' + archivo_audio) }}" preload="auto"></audio>
+
+  <script>
+    const LYRICS_URL = "{{ url_for('static', filename='lyrics/lyrics.json') }}";
+  </script>
+  <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>

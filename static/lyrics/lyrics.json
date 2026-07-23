@@ -1,0 +1,7 @@
+[
+  { "tiempo": 0,  "texto": "[Instrumental / intro]" },
+  { "tiempo": 8,  "texto": "Escribe aquí la primera línea de la canción" },
+  { "tiempo": 12, "texto": "Escribe aquí la segunda línea" },
+  { "tiempo": 16, "texto": "Escribe aquí la tercera línea" },
+  { "tiempo": 20, "texto": "...y así sucesivamente, una línea por objeto" }
+]

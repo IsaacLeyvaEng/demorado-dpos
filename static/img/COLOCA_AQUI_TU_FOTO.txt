@@ -1,0 +1,5 @@
+Coloca aquí tu foto con el nombre exacto: foto.jpg
+
+Debe ser el mismo nombre que pusiste en app.py (variable "archivo_foto").
+Si tu foto es .png, cambia también el valor de "archivo_foto" en app.py
+a "foto.png". Borra este archivo .txt una vez que hayas agregado la foto real.
