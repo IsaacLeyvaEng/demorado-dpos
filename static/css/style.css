@@ -220,20 +220,6 @@ html, body {
   transform: translate(-50%, -50%);
 }
 
-.brazo-disco {
-  position: absolute;
-  top: 3%;
-  right: 8%;
-  width: 4px;
-  height: 140px;
-  background: linear-gradient(var(--gris), var(--negro-suave));
-  border-radius: 4px;
-  transform-origin: top center;
-  transform: rotate(-18deg);
-  transition: transform 0.5s ease;
-}
-.brazo-disco.activo { transform: rotate(8deg); }
-
 @keyframes girar {
   from { transform: rotate(0deg); }
   to   { transform: rotate(360deg); }

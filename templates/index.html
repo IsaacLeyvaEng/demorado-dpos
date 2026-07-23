@@ -19,7 +19,6 @@
     <button id="btn-play" class="btn-play" aria-label="Reproducir canción">
       <span class="triangulo"></span>
     </button>
-    <p class="ayuda">tocá para escuchar</p>
   </div>
 
   <main class="escenario" id="escenario">
@@ -38,7 +37,6 @@
 
     <!-- Columna derecha: foto en formato disco de vinilo -->
     <aside class="columna-foto">
-      <div class="brazo-disco"></div>
       <div id="disco" class="disco">
         <img src="{{ url_for('static', filename='img/' + archivo_foto) }}" alt="Foto" class="foto-disco">
         <div class="hoyo-disco"></div>

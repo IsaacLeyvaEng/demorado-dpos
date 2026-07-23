@@ -7,7 +7,7 @@ CONTEXTO = {
     "titulo_cancion": "Demorado / 3:30",
     "artista": "DPOS",
     "archivo_audio": "demorado.mp3",   # debe existir en static/audio/
-    "archivo_foto": "foto.jpg",        # debe existir en static/img/
+    "archivo_foto": "foto.jpeg",        # debe existir en static/img/
 }
 
 
